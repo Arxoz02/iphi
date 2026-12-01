@@ -1,0 +1,29 @@
+.termino::before {
+    content: "📘";
+    text-decoration: bold;
+    cursor: help;
+    text-align: center;
+    align-items: center;
+    margin: 0px auto;
+}
+.termino:hover::before {
+    content: "📖{";
+    color: var(--deff);
+    font-size: 20px;
+}
+.termino:hover {
+    color: white;
+}
+.termino::after {
+    content: attr(data-def);
+    position: absolute;
+    background-color: var(--deff);
+    color: white;
+    text-align: justify;
+    padding: 1ex;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+.termino:hover::after {
+    opacity: 1;
+}
