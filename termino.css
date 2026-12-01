@@ -1,3 +1,6 @@
+:root {
+    --deff: #43BAF2;
+}
 .termino::before {
     content: "📘";
     text-decoration: bold;
